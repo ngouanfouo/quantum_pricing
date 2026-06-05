@@ -13,7 +13,7 @@ This repository implements a **quantum-accelerated framework for pricing complex
 
 ### The Financial Bottleneck
 
-Complex derivatives (Asian options, multi-asset basket options, path-dependent exotics) cannot be solved analytically via closed-form Black-Scholes equations. Quant desks rely on classical Monte Carlo simulations, which converge at a slow rate of **O(1/sqrt(M))**, where M is the number of samples. Achieving high precision requires millions of paths, creating a massive latency bottleneck for live trading desks.
+Complex derivatives (Asian options, multi-asset basket options, path-dependent exotics) cannot be solved analytically via closed-form Black-Scholes equations. Quant desks rely on classical Monte Carlo simulations, which converge at a slow rate of **O(1/sqrt(M))**, where M is the number of samples. Achieving high precision requires millions of paths,creating a massive latency bottleneck for live trading desks.
 
 ### The Quantum Advantage
 
