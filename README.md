@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
-
+## Author: Tiayo Durel
 ## Overview
 
 This repository implements a **quantum-accelerated framework for pricing complex financial derivatives**, demonstrating the theoretical quadratic speedup of Quantum Amplitude Estimation (QAE) over classical Monte Carlo methods.
